@@ -16,7 +16,7 @@
 - **For whom:** [target customer and the problem they have]
 - **Status:** [idea / building / live]
 - **Stack:** WordPress [6.x], WooCommerce [9.x], PHP [8.1+], MySQL [8], Node [20] for build tools
-- **Owner:** Kimia. Final say on scope, design and anything customer-facing.
+- **Owner:** Kimia Ghafurian ([kimiaghafurian.com](https://kimiaghafurian.com), hello@kimiaghafurian.com). Final say on scope, design and anything customer-facing.
 
 ## 2. Golden rules (never break)
 1. Small steps. One logical change per commit. Do not refactor code outside the task.
