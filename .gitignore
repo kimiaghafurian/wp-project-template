@@ -1,0 +1,14 @@
+/vendor/
+/node_modules/
+/assets/build/
+.env
+.env.*
+*.log
+*.sql
+*.sql.gz
+wp-config.php
+.DS_Store
+.idea/
+.vscode/
+.phpunit.result.cache
+/coverage/
